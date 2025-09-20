@@ -2,6 +2,7 @@ import tkinter as tk
 from tkinter import messagebox
 from PIL import Image, ImageTk
 
+
 nombre = "Instructora Johanna"
 dulce = "Bon Bon Bum"
 

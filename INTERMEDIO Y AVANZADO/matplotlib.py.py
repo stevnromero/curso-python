@@ -37,7 +37,7 @@ Xpoints = np.array([1,1,2,3,4,5,5,3,1])
 Ypoints = np.array([3,5,6,5,6,5,3,1,3])
 #Ypoints = np.array([3,5,6,5,1]) 
 plt.plot(Xpoints, Ypoints, "*-k", ms = 20 ) #= cadena de formato FMT
-plt.fill(Xpoints,Ypoints, color = "red")
+plt.fill(Xpoints,Ypoints, color = "blue")
 #plt.plot(Xpoints, Ypoints, "o-.g", markersize = 20) = Tamaño del marcador
 #plt.plot(Xpoints, Ypoints, "o-.g", markersize = 20, mec = "k") = cambiar el borde del marcador
 #plt.plot(Xpoints, Ypoints, "o-.r", mfc = "k", markersize= 20) = cambiar el color del marcador
@@ -56,12 +56,12 @@ ypoints2= np.array([])
 #plt.plot(Ypoints, ls = "-.", marker = "o", markersize = 20, mec = "black", lw =10) = cambiar el ancho de la linea
 plt.plot(Xpoints,Ypoints, marker = "o", markersize = 20, mfc = "red" )
 plt.fill(Xpoints, Ypoints, color='yellow', alpha=1)
-plt.show()
-"""
+plt.show()"""
+
 
 # ETIQUETAS Y TITULOS
-
-"""import matplotlib.pyplot as plt 
+"""
+import matplotlib.pyplot as plt 
 import numpy as np 
 
 Xpoints = np.array([1,5,1,1])
@@ -76,7 +76,9 @@ plt.fill(Xpoints, Ypoints, color='yellow', alpha=1) # rellenar la figura
 #plt.title("triangulo recto".upper(), fontdict= {"color" : "red", "size" : 10, "family" : "Times new roman"}) #establecer un titulo de la figura y cambiar las propiedades de fuente
 #plt.xlabel("lado 1".upper(), fontdict= {"color" : "red", "size" : 10, "family" : "Times new roman"}) # etiquetar los ejes
 #plt.ylabel("lado 2".upper(), fontdict= {"color" : "red", "size" : 10, "family" : "Times new roman"}) # etiquetar los ejes
-plt.title("triangulo recto".upper(), loc= "left") # posicionar el titulo"""
+plt.title("triangulo recto".upper(), loc= "left") # posicionar el titulo
+
+plt.show()"""
 
 
 
@@ -119,8 +121,8 @@ plt.subplot(1,2,2)
 plt.plot(Xpoints2, Ypoints2)"""
 
 # EJERCICIO 2
-
-"""import matplotlib.pyplot as plt 
+"""
+import matplotlib.pyplot as plt 
 import numpy as np
 
 Xpoints = np.array([2,6,10,8,11,7,6,5,1,4,2,6])
@@ -239,8 +241,8 @@ labels = ["manzana", "melocoton", "banana", "pera"] # etiquetas los nombres cada
 #plt.pie(y, colors = colors, labels= labels, startangle= 90, explode= explotar) # usamos explode() para distanciar cada cuña
 plt.pie(y, colors = colors, labels= labels, shadow= True)
 plt.legend(title = "cuatro frutas") # usamos legend() opcional el titulo
-plt.show() """
-
+plt.show() 
+"""
 
 
 
