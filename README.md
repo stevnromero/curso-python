@@ -1,2 +1,16 @@
+# 📘 Curso PYTHON desde CERO 2022 – Dimasmas
 
-<img width="464" height="343" alt="image" src="https://github.com/user-attachments/assets/7848d81e-0db3-4be9-9a13-dc81c8ee46f4" />
+Acceso directo al **curso completo de Python para principiantes** del canal **Dimasmas**, organizado en una única playlist.
+
+---
+
+## 🎯 Playlist oficial del curso
+
+📺 **Curso PYTHON desde CERO 2022 Completo para Principiantes**  
+https://www.youtube.com/playlist?list=PLVs9JdE6ZZh112EBnYa_wCxYpbVXEXrLF
+
+---
+
+## 🔗 Canal del autor
+https://www.youtube.com/@Dimasmas
+
